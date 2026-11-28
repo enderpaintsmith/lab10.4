@@ -54,9 +54,9 @@ export function AuthProvider({ children }: AuthProviderProps) {
 // Create custom hook for accessing the authentication context
 export function useAuth() {
     const context = useContext(AuthContext);
-
-    // Make sure the hook is used within the authentication provider
+    
     // Implement a guard clause
+    // Make sure the hook is used within the authentication provider
     if (context === undefined) {
         // Send developer-facing error to check component tree config.
         throw new Error('useAuth must be used within an AuthProvider');

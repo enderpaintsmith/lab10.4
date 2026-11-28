@@ -54,3 +54,23 @@
 - [JavaScript Throw Statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw)
 - [JavaScript Error Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)
 - [React Error Boundaries](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary)
+### Application Initialization and Routing
+
+- [React createRoot](https://react.dev/reference/react-dom/client/createRoot)
+- [React StrictMode](https://react.dev/reference/react/StrictMode)
+- [React Router BrowserRouter](https://reactrouter.com/api/declarative-routers/BrowserRouter)
+- [React Router Routing](https://reactrouter.com/start/declarative/routing)
+### Application Entry Point and Module Imports
+
+- [JavaScript import Statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
+- [JavaScript export Statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
+- [TypeScript Non-null Assertion Operator](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#non-null-assertion-operator-postfix-)
+- [Document.getElementById](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
+- [Browser History API](https://developer.mozilla.org/en-US/docs/Web/API/History_API)
+
+### Component Composition and Provider Nesting
+
+- [Keeping Components Pure](https://react.dev/learn/keeping-components-pure)
+- [Your UI as a Tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
+- [Passing Data Deeply with Context](https://react.dev/learn/passing-data-deeply-with-context)
+- [React Router useNavigate](https://reactrouter.com/api/hooks/useNavigate)
