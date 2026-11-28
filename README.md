@@ -44,3 +44,13 @@
 - [Render and Commit](https://react.dev/learn/render-and-commit)
 - [Responding to Events](https://react.dev/learn/responding-to-events)
 - [Updating Data Passed via Context](https://react.dev/reference/react/useContext#updating-data-passed-via-context)
+### Custom Hooks, Type Narrowing and Error Handling
+
+- [Reusing Logic with Custom Hooks](https://react.dev/learn/reusing-logic-with-custom-hooks)
+- [Rules of Hooks](https://react.dev/reference/rules/rules-of-hooks)
+- [React useContext](https://react.dev/reference/react/useContext)
+- [TypeScript Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html)
+- [JavaScript Strict Equality](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality)
+- [JavaScript Throw Statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw)
+- [JavaScript Error Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)
+- [React Error Boundaries](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary)

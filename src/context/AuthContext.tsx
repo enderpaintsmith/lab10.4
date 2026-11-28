@@ -1,5 +1,5 @@
 import { createContext, useState, useContext } from 'react';
-impor type { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 // createContext — creates a shared authentication context.
 // useState — tracks whether the user is logged in.
@@ -15,21 +15,21 @@ interface AuthContextType {
 }
 
 // Define the props accepted by Authentication Provider
-// Undeclared values will be created
 interface AuthProviderProps {
     children: ReactNode;
 }
 
 // Create the authentication context with an initial undefined value
-const AuthContext = createContext<AuthContextType |undefined>(undefined);
+const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 // Create the authentication provider component
 // Specify props w. { children } object destructuring
 export function AuthProvider({ children }: AuthProviderProps) {
 
-    // Setter function for user authentication
-    // Destructure array in order to update user auth. state
-    // Simulate client-side authentication
+    // Destructure array returned by useState
+    // isAuthenticated holds the current authentication state
+    // setIsAuthenticated is the setter function used to update state
+    // This simulates client-side authentication
     const [isAuthenticated, setIsAuthenticated] = useState<boolean>(false);
 
     // Update authentication state when user logs in
@@ -42,11 +42,26 @@ export function AuthProvider({ children }: AuthProviderProps) {
         setIsAuthenticated(false);
     };
 
-    // Provide authentication state nd functions to child components
+    // Provide authentication state and functions to child components
     // Make use of object property shorthand
     return (
         <AuthContext.Provider value={{ isAuthenticated, login, logout }}>
             {children}
         </AuthContext.Provider>
     );
+}
+
+// Create custom hook for accessing the authentication context
+export function useAuth() {
+    const context = useContext(AuthContext);
+
+    // Make sure the hook is used within the authentication provider
+    // Implement a guard clause
+    if (context === undefined) {
+        // Send developer-facing error to check component tree config.
+        throw new Error('useAuth must be used within an AuthProvider');
+
+    }
+    // Return validated authentication context to a consuming component
+    return context;
 }
