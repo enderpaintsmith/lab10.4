@@ -1,33 +1,23 @@
-# React + TypeScript + Vite
+## Documentation & Resources
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### React
+- [React with TypeScript](https://react.dev/learn/typescript)
+- [createContext](https://react.dev/reference/react/createContext)
+- [useContext](https://react.dev/reference/react/useContext)
+- [useState](https://react.dev/reference/react/useState)
+- [Passing Data Deeply with Context](https://react.dev/learn/passing-data-deeply-with-context)
 
-Currently, two official plugins are available:
+### React Router
+- [React Router Documentation](https://reactrouter.com/home)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### TypeScript
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
-## React Compiler
+- [Interfaces and Object Types](https://www.typescriptlang.org/docs/handbook/2/objects.html)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Function Type Expressions](https://www.typescriptlang.org/docs/handbook/2/functions.html#function-type-expressions)
 
-## Expanding the Oxlint configuration
+- [Void Return Type](https://www.typescriptlang.org/docs/handbook/2/functions.html#void)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-# lab10.4
+### Development Tools
+- [Vite Documentation](https://vite.dev/guide/)
