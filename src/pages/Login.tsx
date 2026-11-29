@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from "../context/AuthContext";
 
-export default function login() {
+export default function Login() {
 
     // Access the login function from our authentication context
     const { login } = useAuth();

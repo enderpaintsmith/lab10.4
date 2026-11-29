@@ -19,7 +19,7 @@ export default function Navbar() {
                 {/* Render navigation based on authentication state */}
                 {isAuthenticated ? (
                     <>
-                    <NavLink to="/admin>Admin</>
+                    <NavLink to="/admin">Admin</NavLink>
                     <button onClick={logout}>Logout</button>
                     </>
 
